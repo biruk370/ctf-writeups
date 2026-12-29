@@ -9,4 +9,4 @@ My Personal learning notes and write-ups from PortSwagger Web Security Academy.
 
 - [Finding a Column Containing Text](sqli_02_union_text_column.md)
 
-- [Retriving Data from Other Tables] (sqli_03_union_retrieve_data.md)
+- [Retriving Data from Other Tables](sqli_03_union_retrieve_data.md)
